@@ -5,44 +5,44 @@ Origin: contain-security OpenBao
 Label: OpenBao (unofficial, contain-security)
 Suite: stable
 Codename: stable
-Date: Thu, 19 Nov 2026 20:46:12 UTC
+Date: Thu, 17 Dec 2026 22:13:47 UTC
 Architectures: amd64 arm64
 Components: main
 Description: Unofficial signed apt repo mirroring OpenBao GitHub Releases
 MD5Sum:
- 3530e5797054b5ec4dd53fac6efaae14 1343 main/binary-amd64/Packages
- 5aefad128f358dc682f77ac7b0150952 611 main/binary-amd64/Packages.gz
+ 34c12590bbef072cae8a0313aaabbbda 1343 main/binary-amd64/Packages
+ 39ac6e9012ea0cd068d883d09643907b 613 main/binary-amd64/Packages.gz
  f4e8aedc826b8747ea41c196c7fe076d 205 main/binary-amd64/Release
- 3a36536a877b03a5cfcf0a9eeabf4a0c 1313 main/binary-arm64/Packages
- beab73dd5accb4f11821ab71fcada3cd 597 main/binary-arm64/Packages.gz
+ 340ca9d88b999330b138d6cf0feabac0 1313 main/binary-arm64/Packages
+ b67f6fb634c7a37fb6fa22ebbddbd283 598 main/binary-arm64/Packages.gz
  8671c833e8bb509da4daba4ac57de35f 205 main/binary-arm64/Release
 SHA1:
- 0fa929ed3a70dd9e7da62e7972d2331cf8a4d4ac 1343 main/binary-amd64/Packages
- f94e9de11cad6cbe87fe2a63a1308fe845e8e94f 611 main/binary-amd64/Packages.gz
+ c926d9872f47f231203b28b929b1844230c05dbd 1343 main/binary-amd64/Packages
+ 593ef6bdac9c0f8144fc8598b71f4fe81d7aeb9e 613 main/binary-amd64/Packages.gz
  91e919d54b46beb79b7551fc3373c0429f60147b 205 main/binary-amd64/Release
- e3ac64b3ab09e7dabcd61b448952d8a2cd1f6581 1313 main/binary-arm64/Packages
- 300fb74b7db0dd4432d9be79f396ff062ce0c240 597 main/binary-arm64/Packages.gz
+ 7fb25b0fd5c9926e15d76bfc7ce07d938611a9a2 1313 main/binary-arm64/Packages
+ 4773bd9f8c5b005465d034d09881e3ab97d4566c 598 main/binary-arm64/Packages.gz
  7f71848ad42895d905a46a993958e8b3e62b1c44 205 main/binary-arm64/Release
 SHA256:
- 0a114638de947c24e35e98b0fbad2a613e97676e035f0c62bd683ec5b14fd2b7 1343 main/binary-amd64/Packages
- da8b69af2d09d7184972629d4839789c89f01365d3f507d0da2def13a14f669a 611 main/binary-amd64/Packages.gz
+ ed83f41edf0951d5dd04c96a7c51448af248a55f6f2b57b475a5bcb7700b25b7 1343 main/binary-amd64/Packages
+ a6d0e753e4f552dd3aa7cb26ffa288a3ce37b366ae679c98de6b2ea373a9b642 613 main/binary-amd64/Packages.gz
  c346e4e0a3b43bcfc746df8a2aa65823427df4400efb55540e54cde16a4e24b5 205 main/binary-amd64/Release
- 9304a89f7515af1b51be8d8bfd3c69e60631b76fe706eee55225ce088f59a49a 1313 main/binary-arm64/Packages
- 1f3ae66319dbae89406405c449873c7a5386b5c3650701a505d911ba619eeae1 597 main/binary-arm64/Packages.gz
+ 3006c002edd7fb30e3cfafb3e828c1b7abafe39febea5be070160c4b86e962c7 1313 main/binary-arm64/Packages
+ 15484dc5bc95dd9df053d4b36742cdf4242f5baed957c38a4286975da924149b 598 main/binary-arm64/Packages.gz
  afd1ac6f25782e18fcd92e07f874e887d8265e2b77dd0a7458cfb20bc60d5af0 205 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEzjBrdfJtbpw+HKb0U/Xxy7cr6mYFAmr/YBQACgkQU/Xxy7cr
-6mYGrRAAhVPMr1q8oib2QEMb2DaATALuIH28eg3iv8G4BGq6D/RWEeJL05jLmcgg
-ybgOqvpUEbLkIdhyzHUMPo5JsIBxVFh/XYokS4BEpDe7CckxrZYA9/8W+lol6joI
-xQVqbwgEywn5CCy+cbKq/0phNTxRDT08bMeXmeQt9xb63lz/315SkQ1Rdg4lPdBL
-yh+hfk30oS5r15qmJUznHTgjpCzRO2HF+DXV/86BlX4Q4sgPvOX0xswKq+GLU8N/
-FgxFG3e747/3KIUhQXhrItad1B5Wtg4acy0PzR6LmkdCxJFn00PnFo0kD7z4ZhYs
-EqABVY9lH5HTHmlJybV7fwgoij3BF5O53QAa9GnesTEeehxyhGNk+ZttqO6NkE23
-tiG21c9g1yKrB8YusB74WvgyjMVTOtUy4cIWD4MQTWhqNA+JD3Zjvr6k/XitEEC2
-TpR+cPSQIcfEr0d7gIM6CIZILlsRlQXTNZnJCqUblXvfQnnzm0q19X3QFjIdbPkN
-svpUpDUdusvf6z8flofkEW1NgVfj4Rt8/nPvQaeg/phyOke1XHkdIwwykpSb6g0y
-HzrFwVMCqpnbzBJhJUn1HGStFg5qQztGtGrxEI+oUKnpiDbbTuTSTEWLg5o9CmCQ
-XVNKu7d2I5Y5x3tMOjppl8HPZgJKWmFCUIGLhKZVdgSDkvGooaA=
-=aY8N
+iQIzBAEBCgAdFiEEzjBrdfJtbpw+HKb0U/Xxy7cr6mYFAmskXpsACgkQU/Xxy7cr
+6mZzbg//Z/oUOaAtMVPRA32VqmiPv8Z8jqYTwHFZrkZRy2Gbwdpv2bsK6IMtXM0H
+c4XK1BIMLrVPBPAKCWpaHetCLWCz4AJtzh/fy0KTjycYqZO1FUi7TuVA6Z+OmMyt
+9jW5foinoKOTfj5Sgf1xWCaveMMCRfoY4BWSVCAQHsiamXWPcxudYzhfT2scni8o
+JB98dRqgY0r04wklQqSYI/H9QPlQMCTULnqtrF4KU9EtZQ85lVh8D652q711eskM
+i/9pjCzBKh7HaApRzQxew44rWftHtNmTWc1bbTA4ypw0MVv590JDiitBGXFIL+RX
+uucqbMjXmwJ0WfQKUEisdGwKCPGYNmHwREXyXA4xQnoxO6OARPjkmW/D0LHqXEwR
+8OhBiwzHtHctZLsl93mFUqL4vAIZtm2NnM4nzqw9RaZK4kHslrwhkeNSKSVDlTRp
+T1ZhZdhX5iThSk7dT+PudVSvoumzpyycLMtF9AApd2ibEi6CygSgl7g/hLNgy3bY
+4UWr8G9wXy0v1G4kLin9fvoqNqT3hnT6LkvBpzYky+z6ZShbX5elDYLnluM4hcNy
+zcSGtSKFwPPS/L1H+gnyU2ZMUfL3LgClzqDAXIr2D7reOg5xlHIh3te3OApojq3e
+Si4bvFO5NqqnIirb8q6dz84wruZ8tSGvkXRUSGm1WYW8WSfazNg=
+=DFHP
 -----END PGP SIGNATURE-----

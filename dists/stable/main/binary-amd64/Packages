@@ -1,8 +1,8 @@
 Package: openbao
-Version: 2.7.3
+Version: 2.7.4
 Architecture: amd64
 Maintainer: OpenBao <openbao@lists.openssf.org>
-Installed-Size: 177701
+Installed-Size: 177939
 Replaces: bao
 Provides: openbao
 Depends: openssl
@@ -10,11 +10,11 @@ Conflicts: bao, bao-hsm
 Homepage: https://openbao.org
 Priority: optional
 Section: default
-Filename: pool/main/o/openbao/openbao_2.7.3_amd64.deb
-Size: 75597822
-SHA256: 0800c71469c1d7a5d5c9fb37ce0e441cad97d9fe122dab70391c8371e290b935
-SHA1: edf2c5ecc74cc560b8bdb1d2a10317d42b4f8dbe
-MD5sum: 8e8ec62e2f0b86252f16370d81e6ce24
+Filename: pool/main/o/openbao/openbao_2.7.4_amd64.deb
+Size: 75760170
+SHA256: 7798f67147dbde874f3169ded29fa1fb9978034a5eda2f03c190e2f8e4361816
+SHA1: eb7f7103b2515752b623fa7afa7328b58d46bc5c
+MD5sum: 0c863f434564193a89221751d3682915
 Description: OpenBao exists to provide a software solution to manage, store, and distribute
  sensitive data including secrets, certificates, and keys.
 
